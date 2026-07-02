@@ -19,7 +19,7 @@ The system employs a decoupled, asynchronous queue architecture. Below is the wo
 - **Runtime**: Node.js (v22+)
 - **Backend Framework**: Express.js (v4.21.2)
 - **Database Engine**: SQLite
-- **SQLite Driver**: `better-sqlite3` (v11.8.0) — Chosen for its high performance, synchronous API (preventing nested callbacks in DB operations), and robustness.
+- **SQLite Driver**: `better-sqlite3` (v11.8.0) - Chosen for its high performance, synchronous API (preventing nested callbacks in DB operations), and robustness.
 - **Environment Management**: `dotenv` (v16.4.5)
 
 ---
