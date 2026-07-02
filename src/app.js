@@ -17,6 +17,14 @@ app.use((err, req, res, next) => {
   next();
 });
 
+// Health/Home Route
+app.get("/", (req, res) => {
+  res.json({
+    status: "OK",
+    message: "Event-Driven Notification Dispatcher API is running 🚀"
+  });
+});
+
 // Register api v1 routes
 app.use('/api/v1', eventRoutes);
 
