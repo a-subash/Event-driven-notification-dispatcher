@@ -157,3 +157,17 @@ The asynchronous processing flow operates as follows:
 2. **Sequential Queue Execution**: The worker processes tasks sequentially. While this is simple and prevents SQLite lock contention, it can cause processing delay under heavy loads.
 3. **Hardcoded Channel**: As requested, the default notification channel is hardcoded to `email`.
 4. **Simulated API**: There is no actual SMTP server or SMS gateway attached. The dispatcher only simulates the behavior of an external gateway.
+
+## Output Screenshots
+
+### API Test (POST /api/v1/events)
+
+![Postman Success](outputs/working-postman-success.jpg)
+
+### Render Deployment
+
+![Render Deployment](outputs/working-render-deployment.jpg)
+
+### Live Deployment
+
+![Live Endpoint](outputs/working-live-endpoint.jpg)
