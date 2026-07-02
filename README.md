@@ -162,12 +162,12 @@ The asynchronous processing flow operates as follows:
 
 ### API Test (POST /api/v1/events)
 
-![Postman Success](outputs/working-postman-success.jpg)
+![Postman Success](outputs/working-postman-success.jpeg)
 
 ### Render Deployment
 
-![Render Deployment](outputs/working-render-deployment.jpg)
+![Render Deployment](outputs/working-render-deployment.jpeg)
 
 ### Live Deployment
 
-![Live Endpoint](outputs/working-live-endpoint.jpg)
+![Live Endpoint](outputs/working-live-endpoint.jpeg)
